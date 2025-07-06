@@ -31,6 +31,8 @@ Feel free to reach out for collaboration, opportunities, or if you just want to 
 - 🦀 [MudForge TUI](https://github.com/Coffee-Nerd/MudForge-TUI), a modern, fast, Rust based TUI mud client.
 - 🦀 I've also recently been working on a Rust crate called [UtilPrint](https://crates.io/crates/utilprint), which makes it easy to use colors and unicode (like emojis) in your terminal prints. This crate has been downloaded thousands of times.
 
+- Creator of [MUD Vault](https://mudvault.org), and MANY more MUD community projects.
+
 - 💬 Ask me about **anything.**
 
 <h3 align="left">Connect with me:</h3>
