@@ -24,7 +24,7 @@ Feel free to reach out for collaboration, opportunities, or if you just want to 
 
 - 🔭 I’m currently working on **CoffeeID**, which is a global coffee information database, marketplace, educational hub, and more! This includes a website, and cross-platform mobile app.
 - 🎲 I currently own/maintain a 30+ year old MUD (Multi User Dungeon), written in C, called [Dark Wizardry](https://darkwiz.org). I push changes almost daily. I also made a custom graphical [MUSHclient](https://github.com/Coffee-Nerd/DarkMUSH).
-- 🗡️ [MudForge Web Client](https://play.mudvault.org), a hyper fast, modern, web based MUD client with GPU acceleration, a full lua scripting engine, a widget system, huge protocol support, and more.
+- 🗡️ [MudForge Web Client](https://mudforge.mudvault.org), a hyper fast, modern, web based MUD client with GPU acceleration, a full lua scripting engine, a widget system, huge protocol support, and more.
 - 🦀 I've also recently been working on a Rust crate called [UtilPrint](https://crates.io/crates/utilprint), which makes it easy to use colors and unicode (like emojis) in your terminal prints. This crate has been downloaded thousands of times.
 
 - ⚔️ Creator of [MUD Vault](https://mudvault.org), a resource for Multi-User Dungeons (MUDs) - offering a comprehensive MUD database, code archive, building tools, and community platform for players, builders, and immortals, and MANY more MUD community projects.
